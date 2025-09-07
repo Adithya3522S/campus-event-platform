@@ -1,0 +1,13 @@
+# Backend (Flask) dependencies
+Flask==2.0.1
+Flask-CORS==3.0.10
+# SQLite is included with Python (sqlite3 module), no separate install needed
+
+# Frontend dependencies (Node.js, not installable via pip)
+# For student-app (React Native):
+# - react-native (via npm, installed with `npm install`)
+# - axios (via npm, installed with `npm install axios`)
+# - expo (via npm, installed with `npm install expo`)
+# For admin-portal (React):
+# - react (via npm, installed with `npm install`)
+# - axios (via npm, installed with `npm install axios`)
